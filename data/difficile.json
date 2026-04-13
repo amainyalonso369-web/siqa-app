@@ -1,0 +1,22 @@
+[
+  {"id":41,"question":"Complexité d'un tri par insertion ?","options":["O(n)","O(n log n)","O(n²)","O(1)"],"answer":2},
+  {"id":42,"question":"Commande SQL pour récupérer des données ?","options":["SELECT","INSERT","UPDATE","DELETE"],"answer":0},
+  {"id":43,"question":"Qu'est-ce qu'un framework web ?","options":["Ensemble d'outils réutilisables","Langage","Base de données","Serveur"],"answer":0},
+  {"id":44,"question":"Qu'est-ce qu'un algorithme stable ?","options":["Conserve ordre des égaux","Toujours le plus rapide","Peu de mémoire","Récursif"],"answer":0},
+  {"id":45,"question":"Complexité de la recherche dichotomique ?","options":["O(log n)","O(n)","O(n²)","O(1)"],"answer":0},
+  {"id":46,"question":"Que signifie REST ?","options":["Representational State Transfer","Remote Execution","Real-time","None"],"answer":0},
+  {"id":47,"question":"Qu'est-ce qu'une base relationnelle ?","options":["Tables liées par clés","NoSQL","Fichiers","Mémoire"],"answer":0},
+  {"id":48,"question":"Que fait Git ?","options":["Gestion de versions","Hébergement","Langage","Base de données"],"answer":0},
+  {"id":49,"question":"Qu'est-ce qu'un ORM ?","options":["Object Relational Mapping","Object Remote","Only Read Memory","None"],"answer":0},
+  {"id":50,"question":"Complexité d'un tri rapide (quicksort) ?","options":["O(n log n)","O(n)","O(n²)","O(1)"],"answer":0},
+  {"id":51,"question":"Que fait le mot-clé global ?","options":["Modifie variable globale","Crée variable","Importe","Affiche"],"answer":0},
+  {"id":52,"question":"Qu'est-ce qu'un closure en Python ?","options":["Fonction qui se souvient de son environnement","Classe","Boucle","Module"],"answer":0},
+  {"id":53,"question":"Différence entre Flask et Django ?","options":["Flask micro, Django full","Identiques","Django micro","Aucune"],"answer":0},
+  {"id":54,"question":"Que fait @staticmethod ?","options":["Méthode sans self","Méthode de classe","Fonction normale","Variable"],"answer":0},
+  {"id":55,"question":"Qu'est-ce qu'une transaction en SQL ?","options":["Ensemble d'opérations atomiques","Requête simple","Index","Vue"],"answer":0},
+  {"id":56,"question":"Complexité de la recherche linéaire ?","options":["O(n)","O(log n)","O(n²)","O(1)"],"answer":0},
+  {"id":57,"question":"Que fait le mot-clé yield ?","options":["Crée un générateur","Retourne une valeur","Importe","Affiche"],"answer":0},
+  {"id":58,"question":"Qu'est-ce qu'un middleware ?","options":["Code qui s'exécute entre request et response","Base de données","Fichier","Classe"],"answer":0},
+  {"id":59,"question":"Qu'est-ce qu'un design pattern ?","options":["Solution réutilisable à un problème","Code aléatoire","Algorithme","Fonction"],"answer":0},
+  {"id":60,"question":"Que signifie MVC ?","options":["Model View Controller","Model View Class","Main View Controller","None"],"answer":0}
+]

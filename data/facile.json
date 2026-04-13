@@ -1,0 +1,22 @@
+[
+  {"id":1,"question":"Qu'est-ce qu'une variable en Python ?","options":["Un espace mémoire pour stocker une valeur","Une fonction","Un module","Une classe"],"answer":0},
+  {"id":2,"question":"Quelle fonction affiche du texte ?","options":["print()","input()","len()","range()"],"answer":0},
+  {"id":3,"question":"Comment déclare-t-on une liste vide ?","options":["[]","{}","()","list()"],"answer":0},
+  {"id":4,"question":"Que fait len() ?","options":["Retourne la longueur","Additionne","Crée une boucle","Affiche du texte"],"answer":0},
+  {"id":5,"question":"Différence entre liste et tuple ?","options":["Liste modifiable, tuple non","Tuple modifiable","Identiques","Aucune"],"answer":0},
+  {"id":6,"question":"Comment commenter une ligne ?","options":["#","//","/* */","--"],"answer":0},
+  {"id":7,"question":"Que retourne type(5) ?","options":["<class 'int'>","5","int","type"],"answer":0},
+  {"id":8,"question":"Résultat de 10 // 3 ?","options":["3","3.33","4","Erreur"],"answer":0},
+  {"id":9,"question":"Créer un dictionnaire vide ?","options":["{}","[]","()","dict()"],"answer":0},
+  {"id":10,"question":"Que fait .strip() ?","options":["Supprime espaces","Ajoute espaces","Majuscules","Divise"],"answer":0},
+  {"id":11,"question":"Quelle est la bonne indentation en Python ?","options":["4 espaces","Tab","2 espaces","Aucune"],"answer":0},
+  {"id":12,"question":"Que fait range(5) ?","options":["0 à 4","1 à 5","0 à 5","1 à 4"],"answer":0},
+  {"id":13,"question":"Comment importer math ?","options":["import math","from math","include math","require"],"answer":0},
+  {"id":14,"question":"Que fait input() ?","options":["Lit une entrée utilisateur","Affiche du texte","Crée une liste","Ferme le programme"],"answer":0},
+  {"id":15,"question":"Différence entre break et continue ?","options":["break sort de la boucle","continue passe à l'itération suivante","Identiques","Aucune"],"answer":0},
+  {"id":16,"question":"Que fait la méthode .append() ?","options":["Ajoute à la fin","Supprime","Trie","Inverse"],"answer":0},
+  {"id":17,"question":"Comment créer une fonction ?","options":["def nom():","function nom()","fn nom()","create nom()"],"answer":0},
+  {"id":18,"question":"Que signifie None en Python ?","options":["Aucune valeur","Zéro","Vide","Erreur"],"answer":0},
+  {"id":19,"question":"Que fait bool(0) ?","options":["False","True","0","Erreur"],"answer":0},
+  {"id":20,"question":"Comment convertir en entier ?","options":["int()","str()","float()","list()"],"answer":0}
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": 21,
+    "question": "Que fait append() sur une liste ?",
+    "options": [
+      "Ajoute à la fin",
+      "Supprime",
+      "Trie",
+      "Inverse"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 22,
+    "question": "Qu'est-ce qu'une classe en POO ?",
+    "options": [
+      "Modèle pour créer des objets",
+      "Variable globale",
+      "Boucle",
+      "Fichier"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 23,
+    "question": "Différence entre == et is ?",
+    "options": [
+      "== valeurs, is identités",
+      "Même chose",
+      "is valeurs",
+      "Aucune"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 24,
+    "question": "Que signifie API ?",
+    "options": [
+      "Application Programming Interface",
+      "Advanced Programming",
+      "Automatic",
+      "None"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 25,
+    "question": "Qu'est-ce qu'un héritage ?",
+    "options": [
+      "Classe qui hérite d'une autre",
+      "Fonction qui appelle une autre",
+      "Boucle",
+      "Module"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 26,
+    "question": "Que fait 'self' dans une méthode ?",
+    "options": [
+      "Référence à l'instance",
+      "Référence à la classe",
+      "Inutile",
+      "Boucle"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 27,
+    "question": "Comment gérer une exception ?",
+    "options": [
+      "try / except",
+      "if / else",
+      "for / while",
+      "switch"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 28,
+    "question": "Que fait .pop() ?",
+    "options": [
+      "Supprime et retourne dernier",
+      "Ajoute",
+      "Trie",
+      "Inverse"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 29,
+    "question": "Qu'est-ce qu'une méthode statique ?",
+    "options": [
+      "N'utilise pas self",
+      "Méthode de classe",
+      "Fonction normale",
+      "Variable"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 30,
+    "question": "Que fait super() ?",
+    "options": [
+      "Appelle la méthode de la classe parent",
+      "Crée une nouvelle classe",
+      "Importe",
+      "Affiche"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 31,
+    "question": "Différence entre list et set ?",
+    "options": [
+      "Set n'a pas de doublons",
+      "List n'a pas de doublons",
+      "Identiques",
+      "Aucune"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 32,
+    "question": "Que fait lambda ?",
+    "options": [
+      "Fonction anonyme",
+      "Variable",
+      "Boucle",
+      "Import"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 33,
+    "question": "Comment ouvrir un fichier en lecture ?",
+    "options": [
+      "open('f','r')",
+      "open('f')",
+      "read('f')",
+      "file('f')"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 34,
+    "question": "Que signifie __init__ ?",
+    "options": [
+      "Constructeur",
+      "Destructeur",
+      "Méthode normale",
+      "Variable"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 35,
+    "question": "Qu'est-ce qu'un décorateur ?",
+    "options": [
+      "Modifie une fonction",
+      "Commentaire",
+      "Classe",
+      "Variable"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 36,
+    "question": "Que fait .keys() sur un dict ?",
+    "options": [
+      "Retourne les clés",
+      "Retourne les valeurs",
+      "Retourne les items",
+      "Affiche"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 37,
+    "question": "Comment créer une exception personnalisée ?",
+    "options": [
+      "class MyError(Exception)",
+      "def MyError",
+      "raise MyError",
+      "try MyError"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 38,
+    "question": "Que fait with open() ?",
+    "options": [
+      "Gère automatiquement la fermeture",
+      "Ouvre en écriture",
+      "Lit le fichier",
+      "Crée un fichier"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 39,
+    "question": "Qu'est-ce qu'un package en Python ?",
+    "options": [
+      "Dossier avec __init__.py",
+      "Fichier seul",
+      "Module",
+      "Classe"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 40,
+    "question": "Que fait pip ?",
+    "options": [
+      "Gestionnaire de paquets",
+      "Compilateur",
+      "IDE",
+      "Serveur"
+    ],
+    "answer": 0
+  }
+]
